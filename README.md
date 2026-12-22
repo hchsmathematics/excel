@@ -16,7 +16,7 @@ Try a sample: add `?sample=sales`, `?sample=budget` or `?sample=grades` to the a
 ## Rebuilding
 
 Built from upstream commit `0c0490b28ffa4d5755fe4a50892eae231bf97e2a` with Rust 1.97.0, Trunk 0.22.3,
-wasm-bindgen 0.2.129 and wasm-opt 121. `hchs-changes.patch` holds our only source change (the About box).
+wasm-bindgen 0.2.129 and wasm-opt 121. `hchs-changes.patch` holds our source changes (About box, page title and icon).
 
 ```sh
 git clone https://github.com/storytold/gridcraft && cd gridcraft
