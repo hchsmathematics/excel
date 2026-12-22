@@ -1,0 +1,17 @@
+diff --git a/crates/ui-egui/src/dialogs/about.rs b/crates/ui-egui/src/dialogs/about.rs
+index c48c624..5d91a0a 100644
+--- a/crates/ui-egui/src/dialogs/about.rs
++++ b/crates/ui-egui/src/dialogs/about.rs
+@@ -21,9 +21,9 @@ pub(super) fn about(ui: &mut egui::Ui, d: &mut Dialog) {
+                 ui.label(egui::RichText::new(format!("Built from {commit}")).small());
+             }
+             ui.add_space(4.0);
+-            ui.label("A clean-room, open-source, Rust-native spreadsheet. Part of ArtCraft.");
+-            ui.hyperlink_to("getartcraft.com/apps/gridcraft", "https://getartcraft.com/apps/gridcraft");
+-            ui.hyperlink_to("Join the ArtCraft Discord", "https://discord.gg/artcraft");
++            ui.label("A clean-room, open-source, Rust-native spreadsheet.");
++            ui.label("Based on GridCraft by the ArtCraft team (MIT OR Apache-2.0).");
++            ui.label("This copy is hosted by HCHS Mathematics and is not an official ArtCraft build.");
+         }
+     }
+ }
