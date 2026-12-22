@@ -1,5 +1,7 @@
 # excel
 
+GridCraft for Goal Seek.
+
 A browser spreadsheet for HCHS Mathematics: https://hchsmathematics.github.io/excel/
 
 This is a build of [GridCraft](https://github.com/storytold/gridcraft) by the ArtCraft team, licensed
